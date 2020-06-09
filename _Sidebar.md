@@ -8,5 +8,6 @@
   - [Install on Heroku](https://github.com/AyraHikari/Wiki-Nana-TgBot/wiki/Install-on-Heroku)
 - [Configuration](https://github.com/AyraHikari/Wiki-Nana-TgBot/wiki/Configuration)
 - [Run Nana & Assistant](https://github.com/AyraHikari/Wiki-Nana-TgBot/wiki/Run-Nana-and-Assistant)
+- [Inline Configuration](https://github.com/AyraHikari/Wiki-Nana-TgBot/wiki/Inline-Configuration)
 - [Getting update](https://github.com/AyraHikari/Wiki-Nana-TgBot/wiki/Getting-update)
 - [Contributing](https://github.com/AyraHikari/Wiki-Nana-TgBot/wiki/Contributing)

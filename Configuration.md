@@ -21,6 +21,11 @@ AdminSettings = [388576209] # From guide no 3
 # Using environment variable
 
 ## You will need this to generate session string
+- Go to http://pyrogram-session-maker.ayrahikari.repl.run
+- And then follow the instruction
+- You can create user and bot session strings in there
+
+### OR
 > https://github.com/AyraHikari/pyrogram-session-maker
 
 How to use session-maker?
